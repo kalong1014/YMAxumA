@@ -1,0 +1,59 @@
+[
+  {
+    "name": "http_requests",
+    "benchmark_type": "Network",
+    "iterations": 1000,
+    "concurrency": 4,
+    "total_time": 11489.1696,
+    "avg_time": 11.489169599999999,
+    "min_time": 0.7502,
+    "max_time": 426.2546,
+    "median_time": 1.2344499999999998,
+    "std_dev": 31.374499392110728,
+    "throughput": 348.1539692825146,
+    "resource_usage": {
+      "cpu_usage": 50.0,
+      "memory_usage": 200.0,
+      "disk_io": 5.0,
+      "network_io": 1.0
+    }
+  },
+  {
+    "name": "plugin_operations",
+    "benchmark_type": "Mixed",
+    "iterations": 100,
+    "concurrency": 2,
+    "total_time": 68.7479,
+    "avg_time": 0.6874790000000001,
+    "min_time": 0.5083,
+    "max_time": 1.4211,
+    "median_time": 0.67025,
+    "std_dev": 0.1099002186485541,
+    "throughput": 2909.179771309378,
+    "resource_usage": {
+      "cpu_usage": 50.0,
+      "memory_usage": 200.0,
+      "disk_io": 5.0,
+      "network_io": 1.0
+    }
+  },
+  {
+    "name": "command_execution",
+    "benchmark_type": "CPU",
+    "iterations": 500,
+    "concurrency": 4,
+    "total_time": 602.404,
+    "avg_time": 1.204808,
+    "min_time": 0.7654,
+    "max_time": 5.3393,
+    "median_time": 1.1056,
+    "std_dev": 0.4194591228427391,
+    "throughput": 3320.0310754908664,
+    "resource_usage": {
+      "cpu_usage": 50.0,
+      "memory_usage": 200.0,
+      "disk_io": 5.0,
+      "network_io": 1.0
+    }
+  }
+]

@@ -1,0 +1,41 @@
+{
+  "analysis_name": "代码重复度分析",
+  "timestamp": "2026-02-12 00:53:10",
+  "duration": "15s",
+  "duplicates": [
+    {
+      "id": "DUPL001",
+      "locations": [
+        {
+          "file": "src/core/cache.rs",
+          "start_line": 45,
+          "end_line": 60
+        },
+        {
+          "file": "src/plugin/cache.rs",
+          "start_line": 45,
+          "end_line": 60
+        }
+      ],
+      "similarity": 0.95,
+      "code": "fn get(&self, key: &str) -> Option<Arc<dyn Any + Send + Sync>> {\n    self.cache.get(key)\n}"
+    },
+    {
+      "id": "DUPL002",
+      "locations": [
+        {
+          "file": "src/core/database.rs",
+          "start_line": 120,
+          "end_line": 135
+        },
+        {
+          "file": "src/plugin/database.rs",
+          "start_line": 120,
+          "end_line": 135
+        }
+      ],
+      "similarity": 0.9,
+      "code": "async fn execute(&self, sql: &str) -> Result<(), sqlx::Error> {\n    sqlx::query(sql).execute(&self.pool).await\n}"
+    }
+  ]
+}

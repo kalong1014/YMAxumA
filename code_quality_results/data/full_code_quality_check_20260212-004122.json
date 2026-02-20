@@ -1,0 +1,25 @@
+{
+  "timestamp": "2026-02-12 00:45:10",
+  "checks": [
+    {
+      "type": "代码格式化",
+      "exit_code": 1,
+      "status": "失败",
+      "details": "代码格式不符合标准"
+    },
+    {
+      "type": "代码静态分析",
+      "exit_code": 101,
+      "status": "失败",
+      "details": "发现静态分析问题"
+    },
+    {
+      "type": "代码测试",
+      "exit_code": 101,
+      "status": "失败",
+      "details": "部分测试失败"
+    }
+  ],
+  "check_name": "全面代码质量检查",
+  "duration": "60s"
+}

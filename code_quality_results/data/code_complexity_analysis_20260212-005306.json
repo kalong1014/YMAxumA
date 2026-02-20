@@ -1,0 +1,70 @@
+{
+  "analysis_name": "代码复杂度分析",
+  "timestamp": "2026-02-12 00:53:06",
+  "duration": "20s",
+  "files": [
+    {
+      "functions": [
+        {
+          "complexity": 5,
+          "name": "State::new",
+          "lines": 20
+        },
+        {
+          "complexity": 3,
+          "name": "State::get",
+          "lines": 10
+        },
+        {
+          "complexity": 3,
+          "name": "State::set",
+          "lines": 10
+        },
+        {
+          "complexity": 3,
+          "name": "State::delete",
+          "lines": 10
+        },
+        {
+          "complexity": 1,
+          "name": "State::clear",
+          "lines": 5
+        }
+      ],
+      "complexity": 15,
+      "name": "src/core/state.rs"
+    },
+    {
+      "functions": [
+        {
+          "complexity": 15,
+          "name": "Executor::execute",
+          "lines": 50
+        },
+        {
+          "complexity": 10,
+          "name": "Executor::parse_command",
+          "lines": 30
+        }
+      ],
+      "complexity": 25,
+      "name": "src/command/executor.rs"
+    },
+    {
+      "functions": [
+        {
+          "complexity": 12,
+          "name": "PluginManager::load",
+          "lines": 40
+        },
+        {
+          "complexity": 8,
+          "name": "PluginManager::unload",
+          "lines": 25
+        }
+      ],
+      "complexity": 20,
+      "name": "src/plugin/manager.rs"
+    }
+  ]
+}
